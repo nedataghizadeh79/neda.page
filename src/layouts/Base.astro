@@ -9,6 +9,7 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { getImage } from 'astro:assets';
+import Analytics from '@vercel/analytics/astro';
 import { person } from '../data/site';
 import { homePhoto } from '../data/album';
 import { breadcrumbSchema, personSchema, websiteSchema, type Crumb } from '../data/seo';
@@ -100,6 +101,8 @@ const jsonLd = {
         if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
       } catch {}
     </script>
+    <!-- Private visitor count, seen only in the Vercel dashboard (Analytics). No cookies. -->
+    <Analytics />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
