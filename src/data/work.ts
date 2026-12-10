@@ -243,6 +243,7 @@ export const projects: Project[] = [
       ],
       myPart: [
         'First author of the paper.',
+        'Designed the prompts and critically evaluated GPT-3.5 and Llama 2: their performance, limitations and risks in research.',
         'Read HCI papers closely to judge the models’ answers and find where they were quietly wrong.',
       ],
       teamPart: ['Co-authors: Iman Mohammadi, Vittorio Fuccella and Mattia De Rosa.'],

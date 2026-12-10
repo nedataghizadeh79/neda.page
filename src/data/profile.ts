@@ -24,6 +24,7 @@ export const experience: Role[] = [
       'Built the EntityListWidget for browsing ontology classes, properties and individuals, with search and pagination.',
       'Restructured widgets into separate data and presentation layers, so apps that already have the data can reuse the UI.',
       'Fixed rendering, styling and type bugs, redesigned the Next.js demo and kept Storybook docs up to date.',
+      'Apply prompt engineering with generative AI assistants (Claude, Copilot and GPT) and maintain a versioned guide of reusable prompt templates, recording what changed in each version and why.',
       'Extending the plain JavaScript package so every widget also works without React.',
     ],
   },
@@ -153,6 +154,7 @@ export const skills: Skill[] = [
   { name: 'Communication and recruiting', evidence: 'HR Assistant at AYOT, Jun 2023 – Jan 2024: a very good experience, thanks to my technical background and strong communication skills' },
   { name: 'ServiceNow', evidence: 'Certified System Administrator; Serity projects' },
   { name: 'Python', evidence: 'NLP course projects and research' },
+  { name: 'Prompt engineering', evidence: 'Versioned prompt templates for AI assistants at ZB MED; prompts for GPT-3.5 and Llama 2 in my CHI 2024 workshop paper' },
   { name: 'Git and code review', evidence: 'Branches and reviewed pull requests at ZB MED' },
 ];
 
